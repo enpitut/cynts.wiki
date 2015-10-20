@@ -7,6 +7,7 @@ https://github.com/enpitut/cynts/wiki/%E9%96%8B%E7%99%BA%E7%92%B0%E5%A2%83%E3%81
 # System structure
 
 ![](https://cloud.githubusercontent.com/assets/3294475/9501445/589c7380-4c66-11e5-8b6c-d4bba8f8d62e.png)
+（というか，cake の勉強会やったときに書いた絵）
 
 # Database structure
 
